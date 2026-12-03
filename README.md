@@ -1163,6 +1163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/0872-leaf-similar-trees) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1306-jump-game-iii) |
@@ -1242,6 +1243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1096-brace-expansion-ii](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1096-brace-expansion-ii) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1267-count-servers-that-communicate) |
 | [1306-jump-game-iii](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1306-jump-game-iii) |
@@ -1764,6 +1766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/2977-minimum-cost-to-convert-string-ii) |
@@ -1982,6 +1985,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/3620-network-recovery-pathways) |
 ## Data Stream
 |  |
@@ -2107,4 +2111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AntoniyaJency/Leetcode-Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
