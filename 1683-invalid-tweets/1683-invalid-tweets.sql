@@ -1,4 +1,4 @@
-# Write your MySQL query statement below
+# Write y
 select tweet_id
 from Tweets
-where char_length(content)>15;
+where length(content)>15
